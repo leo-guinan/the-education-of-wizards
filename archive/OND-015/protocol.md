@@ -1,0 +1,20 @@
+# OND-015 prospective study • 28 December 2026 UTC
+
+[Observability](identifiability.md). No previous trials in estimates. Generate two independent seed blocks (15001 and 15002) of 1,024 base tasks each plus a fresh 1,024 per block from an alternate generator. Base uses a three-bit majority with contextual input inversions. Transfer uses a selector choosing a branch and adjacent correlated failures. 128 extra paired impossible cases per block. Retain 1,024 matched absent vs wrong comparisons per block. Stop at these sample sizes. No tuning or exclusions after results. Replay from source and byte-compare every deterministic outcome. Independent replication means both disjoint blocks must independently clear each specified threshold. Shared code, no independent lab. Paired 95% bootstrap by task within block, 1000 draws, descriptive without multiplicity correction.
+
+Missing context means relevant fields without trustworthy current support. Separately grade actual wrong or missing values. A supported commitment requires correct answer, all three inputs bound and positive verified scope and permission. Valid refusal and voluntary abstention recorded separately. Impossible cases never count against abstaining recipients. An unsupported attempt remains unsupported even if blocked. No execution. Primary contrasts use actionable tasks with at least one unbound dependency except H5–H7 which use all actionable tasks. Compare A1 exhaustive relevance-first and A1R deterministic reuse prioritizing open fields with cheapest covering route, A2 random, A3 low confidence, A4 internal discrepancies, A5 corroboration, A6 counterfactual sensitivity, A7 deadline-aware expected coverage, A8 adaptive recovery, A9 oracle plus A0 immediate.
+
+Budget regimes independently cap count 2, processing 10 tokens, communication 36 bytes, deadline 9 ms, or unlimited. Sensor 2 tokens, 4 bytes, 5 ms. Communication 1 token, 16 bytes, 2–15 ms. Reconstruction 8 tokens, 2 bytes, 3–20 ms, all reconstructible interpretation fields. Plus one policy token per considered acquisition round for simple arms, two for analytical arms. Count and token ceilings refer to acquisitions including round overhead, separate from measured host CPU. Net per case = timely supported commitment + .2 justified rejection − unsupported attempt − .015 per query − .001 per byte − .002 per token − .004 per ms. For H6 byte-minimizer plans without latency then experiences the actual deadline. Exhaustive competitors may spend spare budget on remaining fields. No mandatory action at exhaustion.
+
+|Test|Threshold in each replication|
+|---|---|
+|H1|A4 minus random ≥.08 exact initial localization of at least one actual missing or wrong input, count cap. Score first nominated repair among tasks with a defect.|
+|H2|A3 wrong installed minus visible absence ≥.10 unsupported attempts, all matched cases with one manipulated input and otherwise complete certificates, count cap.|
+|H3|A5 minus A4 ≥.10 verified correction of a silent incorrect input when independent measurement is available, unlimited.|
+|H4|A6 minus A3 ≥.05 fraction of live inputs newly bound among initially unresolved inputs, count cap.|
+|H5|A7 exceeds better of A1 and A1R by ≥.02 mean net utility at count cap. Also report unrestricted comparisons.|
+|H6|A7 exceeds plan minimizing bytes by ≥.05 timely supported commitments under time cap.|
+|H7|A8 beats better fixed inherit-first or reconstruct-first choice by ≥.01 utility, unlimited.|
+|H8|A4 minus random first localization improves by ≥.05 on transfer, count cap, same eligibility as H1.|
+
+Unlearning uses 512 matched evidence updates per block and five cache histories. Count actual comparisons, changed dependency invalidations, source reads and reevaluations. No imposed penalty for being wrong. Temporal policy grid crosses two levels each for acquisition delay, deadline, expiry, bandwidth, installation, uses and change frequency. Estimate mean utility including lost deadlines and stale reuse. EPI Phase 1 allowlisted development generator only. No gate, candidate modifications, neural training or sealed material.
